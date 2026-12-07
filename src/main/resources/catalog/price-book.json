@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "id": "PLATFORM",
+      "name": "Platform license (annual)",
+      "prices": { "USD": "12000.00", "EUR": "11000.00", "JPY": "1800000" }
+    },
+    {
+      "id": "ANALYTICS",
+      "name": "Analytics add-on (annual)",
+      "prices": { "USD": "3600.00", "EUR": "3300.00", "JPY": "540000" }
+    },
+    {
+      "id": "SEAT",
+      "name": "User seat (annual)",
+      "prices": { "USD": "49.99", "EUR": "45.99", "JPY": "7500" }
+    },
+    {
+      "id": "SUPPORT_PREMIUM",
+      "name": "Premium support (annual)",
+      "prices": { "USD": "2400.00", "JPY": "360000" }
+    },
+    {
+      "id": "TRAINING_DAY",
+      "name": "On-site training day",
+      "prices": { "USD": "1850.00" }
+    }
+  ]
+}

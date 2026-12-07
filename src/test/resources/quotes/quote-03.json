@@ -1,0 +1,21 @@
+{
+  "description": "Mid-market customer in JPY with a promo code",
+  "quote": {
+    "customer": { "segment": "MID_MARKET", "region": "APAC", "currency": "JPY" },
+    "quoteDate": "2026-12-10",
+    "promoCode": "WINTER500",
+    "lines": [
+      { "productId": "SEAT", "quantity": 60 },
+      { "productId": "TRAINING_DAY", "quantity": 2 }
+    ]
+  },
+  "expected": {
+    "status": "PRICED",
+    "lines": [
+      { "productId": "SEAT", "net": "405000" },
+      { "productId": "TRAINING_DAY", "net": "560069" }
+    ],
+    "promoDiscount": "75685",
+    "total": "889384"
+  }
+}

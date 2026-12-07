@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: quotient
+
+logging:
+  level:
+    com.example.quotient: INFO

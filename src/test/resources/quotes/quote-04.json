@@ -1,0 +1,21 @@
+{
+  "description": "Enterprise customer in USD with volume pricing",
+  "quote": {
+    "customer": { "segment": "ENTERPRISE", "region": "NA", "currency": "USD" },
+    "quoteDate": "2026-12-10",
+    "promoCode": null,
+    "lines": [
+      { "productId": "SEAT", "quantity": 100 },
+      { "productId": "PLATFORM", "quantity": 2 }
+    ]
+  },
+  "expected": {
+    "status": "PRICED",
+    "lines": [
+      { "productId": "SEAT", "net": "3849.23" },
+      { "productId": "PLATFORM", "net": "22080.00" }
+    ],
+    "promoDiscount": "0.00",
+    "total": "25929.23"
+  }
+}

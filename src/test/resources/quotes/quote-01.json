@@ -1,0 +1,21 @@
+{
+  "description": "SMB customer in USD with a promo code",
+  "quote": {
+    "customer": { "segment": "SMB", "region": "NA", "currency": "USD" },
+    "quoteDate": "2026-11-20",
+    "promoCode": "WINTER500",
+    "lines": [
+      { "productId": "SEAT", "quantity": 25 },
+      { "productId": "PLATFORM", "quantity": 1 }
+    ]
+  },
+  "expected": {
+    "status": "PRICED",
+    "lines": [
+      { "productId": "SEAT", "net": "1187.26" },
+      { "productId": "PLATFORM", "net": "12000.00" }
+    ],
+    "promoDiscount": "0.00",
+    "total": "13187.26"
+  }
+}

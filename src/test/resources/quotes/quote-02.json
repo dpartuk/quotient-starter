@@ -1,0 +1,25 @@
+{
+  "description": "Enterprise customer in EUR with the analytics bundle",
+  "quote": {
+    "customer": { "segment": "ENTERPRISE", "region": "EMEA", "currency": "EUR" },
+    "quoteDate": "2026-12-10",
+    "promoCode": null,
+    "lines": [
+      { "productId": "PLATFORM", "quantity": 1 },
+      { "productId": "ANALYTICS", "quantity": 1 },
+      { "productId": "SEAT", "quantity": 120 },
+      { "productId": "SUPPORT_PREMIUM", "quantity": 1 }
+    ]
+  },
+  "expected": {
+    "status": "PRICED",
+    "lines": [
+      { "productId": "PLATFORM", "net": "10120.00" },
+      { "productId": "ANALYTICS", "net": "2428.80" },
+      { "productId": "SEAT", "net": "4315.70" },
+      { "productId": "SUPPORT_PREMIUM", "net": "2035.11" }
+    ],
+    "promoDiscount": "0.00",
+    "total": "18899.61"
+  }
+}

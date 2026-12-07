@@ -1,0 +1,21 @@
+{
+  "description": "Enterprise customer in USD with the bundle and a large promo",
+  "quote": {
+    "customer": { "segment": "ENTERPRISE", "region": "NA", "currency": "USD" },
+    "quoteDate": "2026-12-15",
+    "promoCode": "BIGDEAL2000",
+    "lines": [
+      { "productId": "PLATFORM", "quantity": 1 },
+      { "productId": "ANALYTICS", "quantity": 1 }
+    ]
+  },
+  "expected": {
+    "status": "REQUIRES_APPROVAL",
+    "lines": [
+      { "productId": "PLATFORM", "net": "11040.00" },
+      { "productId": "ANALYTICS", "net": "2649.60" }
+    ],
+    "promoDiscount": "2000.00",
+    "total": "11689.60"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "rules": [
+    {
+      "id": "volume",
+      "type": "VOLUME",
+      "priority": 10,
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null,
+      "tiers": [
+        { "minQuantity": 10, "percentOff": "5" },
+        { "minQuantity": 50, "percentOff": "10" },
+        { "minQuantity": 100, "percentOff": "15" }
+      ]
+    },
+    {
+      "id": "analytics-bundle",
+      "type": "BUNDLE",
+      "priority": 20,
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": null,
+      "requiresProducts": ["PLATFORM", "ANALYTICS"],
+      "discountedProduct": "ANALYTICS",
+      "percentOff": "20"
+    },
+    {
+      "id": "enterprise-segment",
+      "type": "SEGMENT",
+      "priority": 30,
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31",
+      "segment": "ENTERPRISE",
+      "percentOff": "8"
+    },
+    {
+      "id": "winter-promo",
+      "type": "PROMO",
+      "priority": 100,
+      "effectiveFrom": "2026-12-01",
+      "effectiveTo": "2027-02-28",
+      "code": "WINTER500",
+      "amountOff": { "amount": "500.00", "currency": "USD" }
+    },
+    {
+      "id": "big-deal-promo",
+      "type": "PROMO",
+      "priority": 100,
+      "effectiveFrom": "2026-01-01",
+      "effectiveTo": "2026-12-31",
+      "code": "BIGDEAL2000",
+      "amountOff": { "amount": "2000.00", "currency": "USD" }
+    }
+  ]
+}
